@@ -4,7 +4,7 @@ Aplikasi top up game yang dirancang untuk memudahkan pengguna
 melakukan pembelian item game, melihat promo, dan memantau
 riwayat transaksi.
 
-Project ini dibuat sebagai tugas akhir mata kuliah
+Project ini dibuat sebagai tugas mata kuliah
 Interaksi Manusia dan Komputer (IMK).
 
 ## Teknologi yang Digunakan
