@@ -47,8 +47,8 @@ Interaksi Manusia dan Komputer (IMK).
 - [x] Register
 - [x] Beranda
 - [ ] Beranda setelah login
-- [x] Akun belum login
-- [x] Akun sudah login
+- [ ] Akun belum login
+- [ ] Akun sudah login
 - [ ] Promo
 - [ ] Riwayat transaksi
 - [ ] Top up game
@@ -71,7 +71,7 @@ Interaksi Manusia dan Komputer (IMK).
 - [ ] Responsive Mobile
 
 ### 4. Aset
-- [ ] Logo aplikasi
+- [x] Logo aplikasi
 - [ ] Ikon navigasi
 - [ ] Ikon menu
 - [ ] Banner promo
@@ -116,8 +116,7 @@ Interaksi Manusia dan Komputer (IMK).
 1. Clone repository.
 2. Buat branch sesuai bagian yang dikerjakan.
 3. Kerjakan dan simpan perubahan.
-4. Commit dan push ke branch masing-masing.
-5. Buat Pull Request untuk menggabungkan perubahan.
+4. Commit dan push
 
 ## Status Project
 
