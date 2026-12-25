@@ -100,8 +100,20 @@ input {
 
 /* Pencarian */
 .search-section {
+    position: relative;
+    display: flex;
+    align-items: center;
     margin-top: 43px;
     padding: 0 38px;
+}
+
+.search-icon {
+    position: absolute;
+    left: 54px;
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    pointer-events: none;
 }
 
 .search-section input {
@@ -123,6 +135,12 @@ input {
 .category-section {
     margin-top: 23px;
     padding: 0 37px;
+}
+
+.nav-item img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
 }
 
 .category-menu {
@@ -214,4 +232,120 @@ input {
 
 .nav-item.active {
     color: var(--neon-hijau);
+}
+
+/* Splash Screen */
+.splash-page {
+    margin: 0;
+    background: linear-gradient(
+        180deg,
+        #0b151b 0%,
+        #10282c 50%,
+        #0c383b 100%
+    );
+}
+
+.splash-screen {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.splash-logo {
+    width: 65%;
+    max-width: 250px;
+    height: auto;
+}
+
+.splash-screen h1 {
+    font-family: "Orbitron", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    color: #ffffff;
+    margin: 15px 0 0;
+    text-align: center;
+}
+
+/* Loading Bar Splash Screen */
+.loading-bar {
+    width: 60%;
+    max-width: 220px;
+    height: 12px;
+    background-color: #16494b;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 80px;
+}
+
+.loading-progress {
+    width: 0;
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(to right, #00bfc9, #00ffb3);
+    box-shadow: 0 0 10px #00ffb3;
+    animation: loading 5s linear forwards;
+}
+
+@keyframes loading {
+    from {
+        width: 0%;
+    }
+    to {
+        width: 100%;
+    }
+}
+
+/* Sembunyikan semua harga */
+.topup-total .harga {
+    display: none;
+}
+
+/* Tampilkan harga sesuai nominal yang dipilih */
+.topup-page:has(#nominal-86:checked) .harga-86 {
+    display: block;
+}
+
+.topup-page:has(#nominal-172:checked) .harga-172 {
+    display: block;
+}
+
+.topup-page:has(#nominal-257:checked) .harga-257 {
+    display: block;
+}
+
+.topup-page:has(#nominal-700:checked) .harga-700 {
+    display: block;
+}
+
+@property --sisa-waktu {
+    syntax: "<integer>";
+    inherits: false;
+    initial-value: 900;
+}
+
+.countdown {
+    --sisa-waktu: 900;
+    counter-reset:
+        menit calc(var(--sisa-waktu) / 60 - 0.5)
+        detik calc(var(--sisa-waktu) - 60 *
+            round(down, var(--sisa-waktu) / 60, 1) - 0.5)
+        puluhan calc((var(--sisa-waktu) -
+            60 * round(down, var(--sisa-waktu) / 60, 1)) / 10 - 0.5)
+        satuan calc(mod(var(--sisa-waktu), 10) - 0.5);
+    animation: hitung-mundur 900s linear forwards;
+}
+
+.countdown::after {
+    content: counter(menit, decimal-leading-zero)
+             ":"
+             counter(puluhan)
+             counter(satuan);
+}
+
+@keyframes hitung-mundur {
+    from { --sisa-waktu: 900; }
+    to   { --sisa-waktu: 0; }
 }

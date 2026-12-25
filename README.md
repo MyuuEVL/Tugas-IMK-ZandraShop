@@ -42,7 +42,7 @@ Interaksi Manusia dan Komputer (IMK).
 - [x] Menentukan struktur folder project
 
 ### 2. Halaman HTML
-- [ ] Splash Screen
+- [x] Splash Screen
 - [x] Login
 - [x] Register
 - [x] Beranda
@@ -51,16 +51,16 @@ Interaksi Manusia dan Komputer (IMK).
 - [ ] Akun sudah login
 - [ ] Promo
 - [ ] Riwayat transaksi
-- [ ] Top up game
+- [x] Top up game
 - [ ] Pembayaran QRIS
 - [ ] Detail transaksi
 
 ### 3. CSS dan Tampilan
-- [ ] Styling global
-- [ ] Styling Splash Screen
+- [x] Styling global
+- [x] Styling Splash Screen
 - [ ] Styling Login
 - [ ] Styling Register
-- [ ] Styling Beranda
+- [x] Styling Beranda
 - [ ] Styling Akun belum login
 - [ ] Styling Akun sudah login
 - [ ] Styling Promo
@@ -72,10 +72,10 @@ Interaksi Manusia dan Komputer (IMK).
 
 ### 4. Aset
 - [x] Logo aplikasi
-- [ ] Ikon navigasi
-- [ ] Ikon menu
-- [ ] Banner promo
-- [ ] Gambar game
+- [x] Ikon navigasi
+- [x] Ikon menu
+- [x] Banner promo
+- [x] Gambar game
 - [ ] Gambar QRIS
 
 ### 5. Navigasi dan Simulasi
