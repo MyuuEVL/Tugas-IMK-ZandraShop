@@ -18,7 +18,7 @@ Interaksi Manusia dan Komputer (IMK).
 
     zandra-shop/
     ├── index.html
-    ├── beranda-login.html
+    ├── beranda.html
     ├── login.html
     ├── register.html
     ├── akun.html
@@ -46,14 +46,13 @@ Interaksi Manusia dan Komputer (IMK).
 - [x] Login
 - [x] Register
 - [x] Beranda
-- [ ] Beranda setelah login
 - [ ] Akun belum login
 - [ ] Akun sudah login
 - [ ] Promo
 - [ ] Riwayat transaksi
 - [x] Top up game
-- [ ] Pembayaran QRIS
-- [ ] Detail transaksi
+- [x] Pembayaran
+- [x] Detail transaksi
 
 ### 3. CSS dan Tampilan
 - [x] Styling global
