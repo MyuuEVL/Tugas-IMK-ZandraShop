@@ -1,0 +1,217 @@
+/* Font dari Google Fonts (harus paling atas) */
+@import url("https://fonts.googleapis.com/css2?family=Iceland&family=Inter:wght@400;600;700&display=swap");
+
+/* ========== CSS Dasar ========== */
+
+/* Warna dari Figma */
+:root {
+    --bg-gelap: #0c1117;
+    --bg-gradasi: #0c393f;
+    --bg-navbar: #0c161f;
+    --neon-hijau: #19f5cd;
+    --neon-biru: #01e4f7;
+    --border-neon: #15bde2;
+    --teks-putih: #ffffff;
+    --teks-abu: #959595;
+}
+
+/* Reset jarak bawaan browser */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    color: var(--teks-putih);
+    background-color: var(--bg-gelap);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+/* Wadah halaman: seukuran HP, di tengah layar */
+.app-container {
+    width: 100%;
+    max-width: 440px;
+    min-height: 100vh;
+    margin: 0 auto;
+}
+
+/* Latar bergradasi (Beranda) */
+.app-gradasi {
+    background: linear-gradient(to bottom, var(--bg-gelap), var(--bg-gradasi));
+}
+
+/* Font untuk nama toko dan nama game */
+.font-iceland {
+    font-family: "Iceland", sans-serif;
+    font-weight: 400;
+}
+
+/* ========== BERANDA ========== */
+
+/* Logo dan nama toko */
+.header {
+    padding-top: 34px;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo img {
+    width: 65px;
+}
+
+.logo h2 {
+    font-family: "Iceland", sans-serif;
+    font-size: 31px;
+    font-weight: 400;
+}
+
+/* Banner promo */
+.banner-section {
+    margin-top: 44px;
+    padding: 0 27px;
+}
+
+.banner-section img {
+    width: 100%;
+    aspect-ratio: 385 / 166;
+    object-fit: cover;
+}
+
+/* Pencarian */
+.search-section {
+    margin-top: 43px;
+    padding: 0 38px;
+}
+
+.search-section input {
+    width: 100%;
+    height: 47px;
+    padding: 0 16px 0 45px;
+    font-size: 16px;
+    color: var(--teks-putih);
+    background: rgba(255, 255, 255, 0.1) url("assets/icons/cari.svg") no-repeat 11px center / 24px;
+    border: 1px solid #4f7c7f;
+    border-radius: 60px;
+}
+
+.search-section input::placeholder {
+    color: #b4b4b4;
+}
+
+/* Kategori */
+.category-section {
+    margin-top: 23px;
+    padding: 0 37px;
+}
+
+.category-menu {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.category {
+    padding-bottom: 4px;
+    font-size: clamp(15px, 4.5vw, 20px);
+    font-weight: 600;
+    white-space: nowrap;
+    color: rgba(170, 180, 181, 0.6);
+    border-bottom: 1px solid transparent;
+}
+
+.category.active {
+    color: #00f2ff;
+    border-bottom-color: #00f2ff;
+    text-shadow: 0 0 4px var(--neon-hijau);
+}
+
+/* Daftar game */
+.game-section {
+    padding: 30px 16px;
+}
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 101px));
+    justify-content: center;
+    gap: 22px 17px;
+}
+
+.game-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 9px 4px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+}
+
+.game-card img {
+    width: 83px;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.game-card h4 {
+    font-family: "Iceland", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.game-card p {
+    font-family: "Iceland", sans-serif;
+    font-size: 13px;
+    color: var(--neon-biru);
+}
+
+/* Navigasi bawah */
+.bottom-navigation {
+    position: sticky;
+    bottom: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 94px;
+    background-color: var(--bg-navbar);
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    font-size: 14px;
+    color: var(--teks-abu);
+}
+
+.nav-item span {
+    font-size: 28px;
+    line-height: 1;
+}
+
+.nav-item.active {
+    color: var(--neon-hijau);
+}
