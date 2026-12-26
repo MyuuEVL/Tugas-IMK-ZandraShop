@@ -64,9 +64,9 @@ Interaksi Manusia dan Komputer (IMK).
 - [ ] Styling Akun sudah login
 - [ ] Styling Promo
 - [ ] Styling Riwayat
-- [ ] Styling Top Up
-- [ ] Styling Pembayaran
-- [ ] Styling Detail Transaksi
+- [x] Styling Top Up
+- [x] Styling Pembayaran
+- [x] Styling Detail Transaksi
 - [ ] Responsive Mobile
 
 ### 4. Aset
