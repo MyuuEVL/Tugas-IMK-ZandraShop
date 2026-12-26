@@ -3,81 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZANDRA SHOP</title>
+    <title>Masuk - ZANDRA SHOP</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <main class="login-page">
-
-        <!-- Logo Zandra Shop -->
-        <div class="brand">
-            <img src="assets/images/logo.png"
-                 alt="Logo Zandra Shop">
-            <h1>ZANDRA SHOP</h1>
-        </div>
-
-        <!-- Judul Login -->
-        <div class="login-heading">
-            <h2>Masuk Akun</h2>
-            <p>Masuk untuk mulai top up game favoritmu</p>
-        </div>
-
-        <!-- Form Login -->
-        <form class="login-form">
-
-            <div class="input-group">
-                <img src="assets/icons/email.png"
-                     alt="" class="input-icon">
-
-                <input type="text"
-                       name="email"
-                       placeholder="Email atau Nomor HP"
-                       required>
+    <div class="app-container app-gradasi">
+        <main class="login-page">
+            <!-- Logo Zandra Shop -->
+            <div class="brand">
+                <img src="assets/images/logo.png" alt="Logo Zandra Shop">
+                <h1>ZANDRA SHOP</h1>
             </div>
 
-            <div class="input-group">
-                <img src="assets/icons/lock.png"
-                     alt="" class="input-icon">
-
-                <input type="password"
-                       name="password"
-                       placeholder="Kata Sandi"
-                       required>
-
-                <img src="assets/icons/eye-off.png"
-                     alt="Ikon kata sandi"
-                     class="password-icon">
+            <!-- Judul Login -->
+            <div class="login-heading">
+                <h2>Masuk Akun</h2>
+                <p>Masuk untuk mulai top up game favoritmu</p>
             </div>
 
-            <div class="forgot-password">
-                <a href="#">Lupa Kata Sandi?</a>
+            <!-- Form Login -->
+            <form class="login-form" action="akun.html">
+
+                <div class="input-group">
+                    <img src="assets/icons/email.png" alt="" class="input-icon">
+                    <input type="text" placeholder="Email atau Nomor HP"
+                        aria-label="Email atau Nomor HP" required>
+                </div>
+
+                <div class="input-group">
+                    <img src="assets/icons/lock.png" alt="" class="input-icon">
+                    <input type="password" placeholder="Kata Sandi"
+                        aria-label="Kata Sandi" required>
+                    <img src="assets/icons/eye-off.png" alt="" class="password-icon">
+                </div>
+
+                <div class="forgot-password">
+                    <a href="#">Lupa Kata Sandi?</a>
+                </div>
+
+                <button type="submit" class="login-button">Masuk</button>
+
+            </form>
+
+            <!-- Pemisah -->
+            <div class="divider">
+                <span>atau</span>
             </div>
 
-            <button type="submit" class="login-button">
-                Masuk
-            </button>
+            <!-- Login Google -->
+            <a href="akun.html" class="google-button">
+                <img src="assets/icons/google.png" alt="">
+                Masuk Dengan Google
+            </a>
 
-        </form>
-
-        <!-- Pemisah -->
-        <div class="divider">
-            <span>atau</span>
-        </div>
-        
-        <!-- Login Google -->
-        <button type="button" class="google-button">
-            <img src="assets/icons/google.png" alt="">
-            Masuk Dengan Google
-        </button>
-
-        <!-- Link Register -->
-        <p class="register-link">
-            Belum Punya Akun?
-            <a href="register.html">Daftar</a>
-        </p>
-
-    </main>
-
+            <!-- Link Register -->
+            <p class="register-link">
+                Belum Punya Akun?
+                <a href="register.html">Daftar</a>
+            </p>
+        </main>
+    </div>
 </body>
 </html>
