@@ -3,6 +3,10 @@
 
 /* ========== CSS Dasar ========== */
 
+html {
+    scrollbar-gutter: stable;
+}
+
 /* Warna dari Figma */
 :root {
     --bg-gelap: #0c1117;
@@ -348,4 +352,19 @@ input {
 @keyframes hitung-mundur {
     from { --sisa-waktu: 900; }
     to   { --sisa-waktu: 0; }
+}
+
+/* ========== MENU BAWAH TETAP ========== */
+.bottom-navigation {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 440px;
+}
+
+/* Ruang agar isi tidak tertutup menu */
+.app-container:has(.bottom-navigation) {
+    padding-bottom: 94px;
 }
