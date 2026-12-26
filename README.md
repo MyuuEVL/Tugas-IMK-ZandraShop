@@ -120,3 +120,4 @@ Interaksi Manusia dan Komputer (IMK).
 ## Status Project
 
 In Progress
+Zandra semakin didepan
