@@ -46,10 +46,10 @@ Interaksi Manusia dan Komputer (IMK).
 - [x] Login
 - [x] Register
 - [x] Beranda
-- [ ] Akun belum login
-- [ ] Akun sudah login
-- [ ] Promo
-- [ ] Riwayat transaksi
+- [x] Akun belum login
+- [x] Akun sudah login
+- [x] Promo
+- [x] Riwayat transaksi
 - [x] Top up game
 - [x] Pembayaran
 - [x] Detail transaksi
@@ -57,17 +57,17 @@ Interaksi Manusia dan Komputer (IMK).
 ### 3. CSS dan Tampilan
 - [x] Styling global
 - [x] Styling Splash Screen
-- [ ] Styling Login
-- [ ] Styling Register
+- [x] Styling Login
+- [x] Styling Register
 - [x] Styling Beranda
-- [ ] Styling Akun belum login
-- [ ] Styling Akun sudah login
-- [ ] Styling Promo
-- [ ] Styling Riwayat
+- [x] Styling Akun belum login
+- [x] Styling Akun sudah login
+- [x] Styling Promo
+- [x] Styling Riwayat
 - [x] Styling Top Up
 - [x] Styling Pembayaran
 - [x] Styling Detail Transaksi
-- [ ] Responsive Mobile
+- [x] Responsive Mobile
 
 ### 4. Aset
 - [x] Logo aplikasi
@@ -78,13 +78,13 @@ Interaksi Manusia dan Komputer (IMK).
 - [ ] Gambar QRIS
 
 ### 5. Navigasi dan Simulasi
-- [ ] Navigasi antarhalaman
-- [ ] Simulasi login
-- [ ] Simulasi register
-- [ ] Simulasi akun belum login
-- [ ] Simulasi akun sudah login
-- [ ] Simulasi top up
-- [ ] Simulasi pembayaran
+- [x] Navigasi antarhalaman
+- [x] Simulasi login
+- [x] Simulasi register
+- [x] Simulasi akun belum login
+- [x] Simulasi akun sudah login
+- [1/2] Simulasi top up
+- [1/2] Simulasi pembayaran
 
 ### 6. Pengujian dan Finalisasi
 - [ ] Pengujian tampilan
@@ -121,3 +121,17 @@ Interaksi Manusia dan Komputer (IMK).
 
 In Progress
 Zandra semakin didepan
+<!-- Note: yang perlu dipeerbaiki -->
+
+yang jelas gambarnya
+qris
+tampilan iklan banner harusnya mengarah ke promo
+harganya yang masih sama
+bagian struk
+di bagian akun seharusnya: ikon pensil nanti muncul pop up apa gitu
+dibagian riwayat harus sesuai dengan pembelian yang dilakukan
+di bagian top up yang opsi ke 4 ditambahin pemilihan voucher
+lupa kata sandi belum  bisa
+kaca pembesar pencariannya gaada
+kalau kata sandi selesai dan pindah ke tulisan yang lain, efek matanya jadi tidak bisa diinterasikan lagi
+batas waktu kalau sudah habis balikin lagi ke top up mobile legends
