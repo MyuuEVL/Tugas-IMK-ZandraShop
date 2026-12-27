@@ -1,5 +1,7 @@
 # ZANDRA SHOP
 
+> Zandra semakin di depan
+
 Aplikasi top up game yang dirancang untuk memudahkan pengguna
 melakukan pembelian item game, melihat promo, dan memantau
 riwayat transaksi.
@@ -83,8 +85,8 @@ Interaksi Manusia dan Komputer (IMK).
 - [x] Simulasi register
 - [x] Simulasi akun belum login
 - [x] Simulasi akun sudah login
-- [1/2] Simulasi top up
-- [1/2] Simulasi pembayaran
+- [ ] Simulasi top up
+- [ ] Simulasi pembayaran
 
 ### 6. Pengujian dan Finalisasi
 - [ ] Pengujian tampilan
@@ -93,6 +95,20 @@ Interaksi Manusia dan Komputer (IMK).
 - [ ] Perapihan kode
 - [ ] Review bersama anggota kelompok
 - [ ] Finalisasi project
+
+## Yang Perlu Diperbaiki
+
+- [ ] Melengkapi gambar QRIS
+- [ ] Banner iklan mengarah ke halaman Promo
+- [ ] Harga mengikuti nominal yang dipilih sampai detail transaksi
+- [ ] Fitur bagikan struk
+- [ ] Ikon pensil di halaman Akun memunculkan pop-up
+- [ ] Riwayat sesuai dengan pembelian yang dilakukan
+- [ ] Pilihan voucher pada opsi ke-4 di halaman Top Up
+- [ ] Fitur lupa kata sandi
+- [ ] Menambahkan ikon kaca pembesar pada pencarian
+- [ ] Ikon mata tetap bisa diklik setelah pindah kolom
+- [ ] Kembali ke Top Up Mobile Legends jika waktu pembayaran habis
 
 ## Cara Menjalankan Project
 
@@ -115,23 +131,8 @@ Interaksi Manusia dan Komputer (IMK).
 1. Clone repository.
 2. Buat branch sesuai bagian yang dikerjakan.
 3. Kerjakan dan simpan perubahan.
-4. Commit dan push
+4. Commit dan push.
 
 ## Status Project
 
 In Progress
-Zandra semakin didepan
-<!-- Note: yang perlu dipeerbaiki -->
-
-yang jelas gambarnya
-qris
-tampilan iklan banner harusnya mengarah ke promo
-harganya yang masih sama
-bagian struk
-di bagian akun seharusnya: ikon pensil nanti muncul pop up apa gitu
-dibagian riwayat harus sesuai dengan pembelian yang dilakukan
-di bagian top up yang opsi ke 4 ditambahin pemilihan voucher
-lupa kata sandi belum  bisa
-kaca pembesar pencariannya gaada
-kalau kata sandi selesai dan pindah ke tulisan yang lain, efek matanya jadi tidak bisa diinterasikan lagi
-batas waktu kalau sudah habis balikin lagi ke top up mobile legends

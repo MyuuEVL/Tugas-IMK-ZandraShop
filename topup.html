@@ -3,10 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Up Game | Zandra Shop</title>
     <link rel="stylesheet" href="style.css">
-    <title>Top Up Mobile Legends | Zandra Shop</title>
 </head>
 <body class="topup-page">
+    <!-- Penanda game yang dipilih -->
+    <span id="ff" class="pilih-game"></span>
+    <span id="pubg" class="pilih-game"></span>
+    <span id="valo" class="pilih-game"></span>
+    <span id="hsr" class="pilih-game"></span>
+    <span id="genshin" class="pilih-game"></span>
+    <span id="aov" class="pilih-game"></span>
+    <span id="lol" class="pilih-game"></span>
+    <span id="hok" class="pilih-game"></span>
+    <span id="roblox" class="pilih-game"></span>
+    <span id="breakout" class="pilih-game"></span>
+    <span id="blood" class="pilih-game"></span>
+    <span id="efootball" class="pilih-game"></span>
+    <span id="mho" class="pilih-game"></span>
+    <span id="rivals" class="pilih-game"></span>
+
     <div class="app-container app-gradasi">
         <header class="app-header">
             <div class="app-header-logo">
@@ -15,99 +31,148 @@
             </div>
             <p>Tempat Top up<br>Game Terpercaya!</p>
         </header>
+
         <main class="topup-content">
             <div class="topup-title">
                 <a href="beranda.html" class="topup-back">❮</a>
-                <h2>Top Up Mobile Legends</h2>
+                <h2>Top Up Game</h2>
             </div>
 
-            <div class="topup-game-info">
-                <img src="assets/images/Mole.png"
-                    alt="Mobile Legends">
+            <div class="topup-game-info info-ml">
+                <img src="assets/images/Mole.png" alt="">
                 <span>Mobile Legends: Bang Bang</span>
+            </div>
+            <div class="topup-game-info info-lain info-ff">
+                <img src="assets/images/freefire.jpg" alt="">
+                <span>Free Fire</span>
+            </div>
+            <div class="topup-game-info info-lain info-pubg">
+                <img src="assets/images/pubg.jpg" alt="">
+                <span>PUBG Mobile</span>
+            </div>
+            <div class="topup-game-info info-lain info-valo">
+                <img src="assets/images/valo.jpg" alt="">
+                <span>Valorant</span>
+            </div>
+            <div class="topup-game-info info-lain info-hsr">
+                <img src="assets/images/hsr.jpg" alt="">
+                <span>Honkai Star Rail</span>
+            </div>
+            <div class="topup-game-info info-lain info-genshin">
+                <img src="assets/images/genshin.jpg" alt="">
+                <span>Genshin Impact</span>
+            </div>
+            <div class="topup-game-info info-lain info-aov">
+                <img src="assets/images/aov.jpg" alt="">
+                <span>Arena Of Valor</span>
+            </div>
+            <div class="topup-game-info info-lain info-lol">
+                <img src="assets/images/LOL.jpg" alt="">
+                <span>LOL: Wild Rift</span>
+            </div>
+            <div class="topup-game-info info-lain info-hok">
+                <img src="assets/images/HOK.jpg" alt="">
+                <span>Honor Of Kings</span>
+            </div>
+            <div class="topup-game-info info-lain info-roblox">
+                <img src="assets/images/roblox.png" alt="">
+                <span>Roblox</span>
+            </div>
+            <div class="topup-game-info info-lain info-breakout">
+                <img src="assets/images/arenabreakout.jpg" alt="">
+                <span>Arena Breakout</span>
+            </div>
+            <div class="topup-game-info info-lain info-blood">
+                <img src="assets/images/bloodstrike.png" alt="">
+                <span>Blood Strike</span>
+            </div>
+            <div class="topup-game-info info-lain info-efootball">
+                <img src="assets/images/Efootball.png" alt="">
+                <span>EFootball</span>
+            </div>
+            <div class="topup-game-info info-lain info-mho">
+                <img src="assets/images/MHO.png" alt="">
+                <span>MH Outlanders</span>
+            </div>
+            <div class="topup-game-info info-lain info-rivals">
+                <img src="assets/images/rivals.jpg" alt="">
+                <span>Marvel Rivals</span>
             </div>
 
             <!-- Input ID Game -->
             <section class="topup-section">
                 <h3>1. Masukan User ID</h3>
-
                 <div class="topup-id-box">
                     <div class="topup-id-inputs">
-                        <label>
-                            User ID
-                            <input type="text" placeholder="123456789">
-                        </label>
-
-                        <label>
-                            Server ID
-                            <input type="text" placeholder="(2541)">
-                        </label>
+                        <label>User ID<input type="text" placeholder="123456789"></label>
+                        <label>Server ID<input type="text" placeholder="(2541)"></label>
                     </div>
-
-                    <span class="topup-nickname">
-                        ✓ NamaPlayer_IDs
-                    </span>
+                    <span class="topup-nickname">✓ NamaPlayer_ID</span>
                 </div>
             </section>
 
             <!-- Pilihan Nominal -->
             <section class="topup-section">
                 <h3>2. Pilih Nominal</h3>
-
                 <div class="topup-nominal-grid">
-
                     <label class="topup-nominal">
-                        <input type="radio" name="nominal" id="nominal-86" value="86">
-                        <strong>86 Diamonds</strong>
-                        <small>Diamond</small>
+                        <input type="radio" name="nominal" id="nominal-86">
+                        <strong>86 <span class="satuan"></span></strong>
+                        <small><span class="satuan"></span></small>
                         <b>Rp 20.000</b>
                     </label>
-
                     <label class="topup-nominal">
-                        <input type="radio" name="nominal" id="nominal-172" value="172" checked>
-                        <strong>172 Diamonds</strong>
-                        <small>Diamond</small>
+                        <input type="radio" name="nominal" id="nominal-172" checked>
+                        <strong>172 <span class="satuan"></span></strong>
+                        <small><span class="satuan"></span></small>
                         <b>Rp 40.000</b>
                     </label>
-
                     <label class="topup-nominal">
-                        <input type="radio" name="nominal" id="nominal-257" value="257">
-                        <strong>257 Diamonds</strong>
-                        <small>Diamond</small>
+                        <input type="radio" name="nominal" id="nominal-257">
+                        <strong>257 <span class="satuan"></span></strong>
+                        <small><span class="satuan"></span></small>
                         <b>Rp 60.000</b>
                     </label>
-
                     <label class="topup-nominal">
-                        <input type="radio" name="nominal" id="nominal-700" value="700">
-                        <strong>700 Diamonds</strong>
-                        <small>Diamond</small>
+                        <input type="radio" name="nominal" id="nominal-700">
+                        <strong>700 <span class="satuan"></span></strong>
+                        <small><span class="satuan"></span></small>
                         <b>Rp 160.000</b>
                     </label>
-
                 </div>
             </section>
 
-           <!-- Metode Pembayaran -->
+            <!-- Metode Pembayaran -->
             <section class="topup-section">
                 <h3>3. Pilih Metode Pembayaran</h3>
-
                 <label class="topup-method">
                     <input type="radio" name="payment" checked>
                     <img src="assets/images/qris.svg" alt="">
                     QRIS
                 </label>
-
                 <label class="topup-method">
                     <input type="radio" name="payment">
                     <img src="assets/images/gopay.svg" alt="">
                     GoPay
                 </label>
-
                 <label class="topup-method">
                     <input type="radio" name="payment">
                     <img src="assets/images/dana.svg" alt="">
                     DANA
                 </label>
+            </section>
+
+            <!-- Voucher -->
+            <section class="topup-section topup-voucher">
+                <h3>4. Voucher / Kode Promo</h3>
+                <div class="voucher-box">
+                    <input type="text" class="voucher-input" placeholder="Masukkan kode" aria-label="Kode voucher atau promo">
+                    <label class="voucher-tombol">
+                        <input type="checkbox" id="pakai-voucher">
+                        Pakai
+                    </label>
+                </div>
+                <p class="voucher-pesan">✓ Kode dipakai (simulasi)</p>
             </section>
 
             <!-- Total Pembayaran -->
@@ -119,10 +184,7 @@
                     <h2 class="harga harga-257">Rp 60.000</h2>
                     <h2 class="harga harga-700">Rp 160.000</h2>
                 </div>
-
-                <a href="pembayaran.html" class="topup-pay">
-                    Bayar Sekarang
-                </a>
+                <a href="pembayaran.html" class="topup-pay">Bayar Sekarang</a>
             </div>
         </main>
     </div>

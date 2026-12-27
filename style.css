@@ -1,7 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Iceland&family=Inter:wght@300;400;500;600;700;800&family=Orbitron&display=swap");
-s
-/* ========== CSS Dasar ========== */
 
+/* ========== CSS Dasar ========== */
 html {
     scrollbar-gutter: stable;
 }
@@ -311,16 +310,6 @@ input {
     to {
         width: 100%;
     }
-}s
-
-/* ========== MENU BAWAH TETAP ========== */
-.bottom-navigation {
-    position: fixed;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 100%;
-    max-width: 440px;
 }
 
 /* Ruang agar isi tidak tertutup menu */
@@ -1409,4 +1398,110 @@ input {
     .app-header { padding-left: 16px; }
 
     .trx-content { padding-left: 14px; padding-right: 14px; }
+}
+
+/* Tombol klaim promo */
+.tombol-klaim {
+    padding: 8px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #000;
+    background: linear-gradient(to right, #01e4f7, #06f15c);
+    border-radius: 50px;
+    box-shadow: 0 0 6px var(--neon-hijau);
+}
+/* ========== PILIHAN GAME ========== */
+.pilih-game { position: fixed; top: 0; }
+.info-lain { display: none; }
+.pilih-game:target ~ .app-container .info-ml { display: none; }
+.satuan::after { content: "Diamonds"; }
+
+#ff:target ~ .app-container .info-ff { display: flex; }
+
+#pubg:target ~ .app-container .info-pubg { display: flex; }
+#pubg:target ~ .app-container .satuan::after { content: "UC"; }
+
+#valo:target ~ .app-container .info-valo { display: flex; }
+#valo:target ~ .app-container .satuan::after { content: "VP"; }
+
+#hsr:target ~ .app-container .info-hsr { display: flex; }
+#hsr:target ~ .app-container .satuan::after { content: "Oneiric Shard"; }
+
+#genshin:target ~ .app-container .info-genshin { display: flex; }
+#genshin:target ~ .app-container .satuan::after { content: "Genesis Crystal"; }
+
+#aov:target ~ .app-container .info-aov { display: flex; }
+#aov:target ~ .app-container .satuan::after { content: "Voucher"; }
+
+#lol:target ~ .app-container .info-lol { display: flex; }
+#lol:target ~ .app-container .satuan::after { content: "Wild Cores"; }
+
+#hok:target ~ .app-container .info-hok { display: flex; }
+#hok:target ~ .app-container .satuan::after { content: "Tokens"; }
+
+#roblox:target ~ .app-container .info-roblox { display: flex; }
+#roblox:target ~ .app-container .satuan::after { content: "Robux"; }
+
+#breakout:target ~ .app-container .info-breakout { display: flex; }
+#breakout:target ~ .app-container .satuan::after { content: "Bonds"; }
+
+#blood:target ~ .app-container .info-blood { display: flex; }
+#blood:target ~ .app-container .satuan::after { content: "Gold"; }
+
+#efootball:target ~ .app-container .info-efootball { display: flex; }
+#efootball:target ~ .app-container .satuan::after { content: "Coins"; }
+
+#mho:target ~ .app-container .info-mho { display: flex; }
+#mho:target ~ .app-container .satuan::after { content: "Koin"; }
+
+#rivals:target ~ .app-container .info-rivals { display: flex; }
+#rivals:target ~ .app-container .satuan::after { content: "Lattice"; }
+
+/* ========== VOUCHER ========== */
+.topup-voucher { margin-bottom: 24px; }
+.voucher-box { display: flex; gap: 10px; }
+
+.voucher-input {
+    flex: 1;
+    min-width: 0;
+    height: 48px;
+    padding: 0 16px;
+    font-size: 16px;
+    color: var(--teks-putih);
+    background: rgba(38, 57, 67, 0.68);
+    border: 1px solid #4f7c7f;
+    border-radius: 15px;
+}
+
+.voucher-tombol {
+    display: flex;
+    align-items: center;
+    padding: 0 22px;
+    font-weight: 700;
+    color: #000;
+    background: linear-gradient(to right, #01e4f7, #06f15c);
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.voucher-tombol input { position: absolute; opacity: 0; }
+.voucher-pesan { display: none; margin-top: 10px; color: #06f15c; }
+
+.topup-voucher:has(.voucher-input:not(:placeholder-shown)):has(#pakai-voucher:checked) .voucher-pesan {
+    display: block;
+    
+}
+/* ========== TOMBOL KELUAR ========== */
+.tombol-keluar {
+    display: block;
+    margin-top: 24px;
+    padding: 12px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    color: #ff6b6b;
+    background: rgba(179, 12, 12, 0.15);
+    border: 1px solid #b30c0c;
+    border-radius: 50px;
+    box-shadow: 0 0 8px rgba(255, 107, 107, 0.4);
 }
